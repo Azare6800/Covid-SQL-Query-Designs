@@ -1,1 +1,1 @@
-#SQL Query Designs for Covid Statistics Tableau Dashboard#
+# SQL Query Designs for Covid Statistics Tableau Dashboard
