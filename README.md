@@ -10,6 +10,6 @@ SQL query features:
 - Aggregates
 - partitioning
 - Value re-casting
-- filtering for null
+- filtering for null  
 (I intend to display dense rankings, null filtering after trimming, and duplicates filtering)
 
